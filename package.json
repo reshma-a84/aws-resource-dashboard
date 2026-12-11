@@ -1,0 +1,26 @@
+{
+  "name": "aws-resource-dashboard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Read-only local dashboard for AWS resource inventory and Service Quotas usage across regions.",
+  "license": "MIT",
+  "type": "module",
+  "workspaces": [
+    "server",
+    "web"
+  ],
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,magenta \"npm:dev -w server\" \"npm:dev -w web\"",
+    "demo": "concurrently -k -n api,web -c blue,magenta \"npm:demo -w server\" \"npm:dev -w web\"",
+    "build": "npm run build -w web",
+    "start": "npm run build && npm run start -w server",
+    "typecheck": "npm run typecheck -w server && npm run typecheck -w web",
+    "test": "npm run test -w server"
+  },
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  }
+}

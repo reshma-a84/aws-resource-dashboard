@@ -1,0 +1,44 @@
+@import 'tailwindcss';
+
+/* Dark mode follows a `dark` class on <html>, set from the theme toggle. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/*
+ * Chart colours are defined once as CSS variables, with separate steps for
+ * light and dark surfaces (validated for colour-vision deficiency).
+ */
+:root {
+  color-scheme: light;
+  --surface: #ffffff;
+  --text-primary: #191919;
+  --text-secondary: #666666;
+  --grid: #e5e5e5;
+  --series-1: #257de0; /* blue: active */
+  --series-2: #f47230; /* orange: inactive */
+  --series-3: #00b894;
+  --series-4: #f2a600;
+  --series-other: #9c9c9c;
+  --status-good: #0aac23;
+  --status-warning: #fbb315;
+  --status-critical: #dc3c3d;
+  --status-unknown: #b3b3b3;
+}
+
+.dark {
+  color-scheme: dark;
+  --surface: #191919;
+  --text-primary: #efefef;
+  --text-secondary: #9c9c9c;
+  --grid: #333333;
+  --series-1: #338ced;
+  --series-2: #e76624;
+  --series-3: #00a888;
+  --series-4: #d28e05;
+  --series-other: #6b6b6b;
+  --status-unknown: #5c5c5c;
+}
+
+body {
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  font-feature-settings: 'tnum';
+}

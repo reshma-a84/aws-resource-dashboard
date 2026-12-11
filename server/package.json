@@ -1,0 +1,40 @@
+{
+  "name": "@dashboard/server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "start": "NODE_ENV=production tsx src/index.ts",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "demo": "DASHBOARD_DEMO=1 tsx watch src/index.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-api-gateway": "^3.1189.0",
+    "@aws-sdk/client-apigatewayv2": "^3.1189.0",
+    "@aws-sdk/client-cloudwatch": "^3.1189.0",
+    "@aws-sdk/client-dynamodb": "^3.1189.0",
+    "@aws-sdk/client-ec2": "^3.1189.0",
+    "@aws-sdk/client-ecs": "^3.1189.0",
+    "@aws-sdk/client-eks": "^3.1189.0",
+    "@aws-sdk/client-elastic-load-balancing-v2": "^3.1189.0",
+    "@aws-sdk/client-lambda": "^3.1189.0",
+    "@aws-sdk/client-rds": "^3.1189.0",
+    "@aws-sdk/client-s3": "^3.1189.0",
+    "@aws-sdk/client-service-quotas": "^3.1189.0",
+    "@aws-sdk/client-sts": "^3.1189.0",
+    "@aws-sdk/credential-providers": "^3.1189.0",
+    "express": "^5.1.0",
+    "tsx": "^4.20.6"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.6",
+    "@types/node": "^22.19.0",
+    "@types/supertest": "^6.0.3",
+    "aws-sdk-client-mock": "^4.1.0",
+    "supertest": "^7.1.4",
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.0"
+  }
+}
